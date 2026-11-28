@@ -4,7 +4,9 @@ Cole isto numa sessão nova junto com o vídeo/GIF de referência:
 
 ---
 
-Vou te mandar um vídeo de referência. Quero que você **copie exatamente essa animação** em HyperFrames, quadro a quadro, sem inventar nada.
+Vou te mandar um vídeo de referência. Quero que você **copie exatamente essa animação E o estilo visual dela** em HyperFrames, quadro a quadro, sem inventar nada.
+
+**Estilo:** neste vídeo, ignore o estilo padrão do canal (blocos tipo Roblox do PROMPT-VIDEO.md). Use o estilo da referência: traço (espessura e cor do contorno), tipo de sombreamento (chapado, cel-shading, gradiente), proporções dos personagens, formato de olhos/boca/cabelo, textura, paleta, iluminação, fundo, granulação e efeitos (brilho, linhas de velocidade, tremida). Antes de animar, faça UMA folha “original × nosso” do personagem e do cenário parados e ajuste até o estilo bater.
 
 **Ferramenta:** use a skill `/reverse-any-video` (e `/hyperframes` para o contrato de render). Comece por `using-superpowers`.
 
